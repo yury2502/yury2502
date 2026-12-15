@@ -18,8 +18,8 @@ Tenho interesse em desenvolvimento Front-end e busco constantemente aprender nov
 
 ## Tecnologias e ferramentas
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 - Node.js
 - Git
